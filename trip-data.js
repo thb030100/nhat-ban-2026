@@ -1,5 +1,6 @@
 // Lịch và nơi lưu trú được đồng bộ từ file Markdown người đi cung cấp ngày 04/11/2026.
 // "Đã chọn" là phương án lưu trú, không đồng nghĩa đã đặt phòng hoặc thanh toán.
+// Cập nhật 12/12/2026: bus Klook 25/12 (07:25, VBJ498083) và Kodama 827 ngày 27/12 đã đặt. Bus Fujikyu Kawaguchiko → Mishima ngày 27/12 vẫn chưa đặt.
 (function(){
   function S(n,q,m,h){return {n:n,q:q||n,m:m||"train",h:!!h}}
   window.JP_TRIP={
@@ -37,15 +38,15 @@
         ["17:15–18:15","Dạo Roppongi Hills miễn phí","Đi qua 66 Plaza, tượng nhện Maman, West Walk Christmas Tree và Mohri Garden Illumination."],
         ["18:15–19:45","Ăn tối tại Roppongi Hills Christmas Market","Tham quan chợ Giáng sinh ở Ō-Yane Plaza; vào cửa miễn phí."],
         ["19:45–20:30","Keyakizaka Illumination","Chụp đèn trắng xanh và Tokyo Tower ở cuối phố."]
-       ],notes:[["tip","Roppongi Hills Christmas Market 2026 được công bố tại Ō-Yane Plaza, miễn phí vào cửa; chương trình diễn ra tới 25/12. Xem <a href=\"https://www.roppongihills.com/sp/christmashills/101/\" target=\"_blank\" rel=\"noopener\">thông tin chính thức</a>. Nội dung hoặc giờ có thể thay đổi khi thời tiết xấu."],["warn","Ngày 25/12 đi Fuji bằng bus 09:15, nên về khách sạn sau Keyakizaka và chuẩn bị hành lý trước khi ngủ."]]},
+       ],notes:[["tip","Roppongi Hills Christmas Market 2026 được công bố tại Ō-Yane Plaza, miễn phí vào cửa; chương trình diễn ra tới 25/12. Xem <a href=\"https://www.roppongihills.com/sp/christmashills/101/\" target=\"_blank\" rel=\"noopener\">thông tin chính thức</a>. Nội dung hoặc giờ có thể thay đổi khi thời tiết xấu."],["warn","Ngày 25/12 bus Fuji khởi hành 07:25, nên về khách sạn sau Keyakizaka, soạn vali và ngủ sớm."]]},
 
       {id:"d25",dnum:"25",dateLabel:"25",w:"Thứ 6",k:"富士",title:"Kawaguchiko và ánh chiều Yamanakako",sleep:"Super Hotel Fujikawaguchiko Natural Hot Spring",
        maps:[{pts:[S("Busta Shinjuku","Shinjuku Expressway Bus Terminal"),S("Kawaguchiko Station","Kawaguchiko Station","road"),S("Super Hotel","Super Hotel Fujikawaguchiko Natural Hot Spring","road",true),S("Nagaike Shinsui Park","Nagaike Shinsui Park","road"),S("Hirano Beach","Hirano Beach Yamanakako","road")]}],
        items:[
-        ["08:00–09:05","Ăn sáng, trả phòng và đến Busta Shinjuku","Mang toàn bộ vali theo chặng Fuji; dành 25–30 phút đi bộ và có mặt trước giờ bus.","move","busta"],
-        ["09:15–11:00","Bus Shinjuku → Kawaguchiko","Chuyến thẳng dự kiến khoảng 1 giờ 45 phút; giữ đệm nếu đường đông.","move"],
-        ["11:00–11:30","Gửi vali tại Super Hotel","Taxi từ ga khoảng 5 phút; khách sạn nhận phòng từ 15:00."],
-        ["11:30–12:15","Ăn trưa Kawaguchiko","Ưu tiên quán gần ga hoặc khách sạn trước khi đi Yamanakako."],
+        ["06:10–07:10","Ăn sáng, trả phòng và đến Busta Shinjuku","Mang toàn bộ vali theo chặng Fuji; dành 25–30 phút đi bộ và có mặt trước giờ bus 07:25.","move","busta"],
+        ["07:25–09:10","Bus Shinjuku → Kawaguchiko · đã đặt","Klook VBJ498083, khởi hành 07:25 từ Busta Shinjuku. Chuyến thẳng khoảng 1 giờ 45 phút; giữ đệm nếu đường đông.","move"],
+        ["09:10–09:40","Gửi vali tại Super Hotel","Taxi từ ga khoảng 5 phút; khách sạn nhận phòng từ 15:00."],
+        ["09:40–12:15","Nghỉ gần ga và ăn trưa Kawaguchiko","Tới sớm nhờ chuyến 07:25; ưu tiên quán gần ga hoặc khách sạn trước khi đi Yamanakako."],
         ["12:15–13:45","Nagaike Shinsui Park","Taxi có tài xế đưa tới bờ hồ Yamanaka; chụp Fuji và mặt hồ tùy mây."],
         ["13:45–15:15","Hirano Beach","Đi dọc hồ, dừng chụp ảnh và uống đồ nóng."],
         ["15:15–16:45","Ánh chiều ở Hirano","Chọn điểm dừng ven hồ hợp lệ; mặt trời lặn khoảng 16:38 nhưng có thể khuất núi sớm hơn."],
@@ -66,14 +67,18 @@
       {id:"d27",dnum:"27",dateLabel:"27",w:"Chủ nhật",k:"京都",title:"Rời Fuji, đến Kyoto qua Mishima",sleep:"Miyako Hotel Kyoto Hachijo",
        maps:[{pts:[S("Super Hotel","Super Hotel Fujikawaguchiko Natural Hot Spring",null,true),S("Kawaguchiko Station","Kawaguchiko Station","road"),S("Mishima North Exit","Mishima Station North Exit","road"),S("Kyoto Station","Kyoto Station","train"),S("Miyako Hotel","Miyako Hotel Kyoto Hachijo","walk",true)]}],
        items:[
-        ["07:00–09:10","Ăn sáng, ngắm Fuji hoặc quay lại Oishi","Chỉ đi Oishi nếu chiều hôm trước bị mây che; còn lại dành sáng nghỉ."],
-        ["09:10–10:30","Trả phòng và đến ga Kawaguchiko","Lấy toàn bộ vali tại khách sạn, mang theo lên bus đi Mishima và có mặt trước giờ xe chạy.","move"],
-        ["10:55–12:25","Mishima–Kawaguchiko Liner","Bus đặt chỗ trước đến Mishima Station North Exit; giờ thực tế cần xác nhận.","move"],
-        ["12:25–13:30","Đệm chuyển tàu và ăn trưa","Chừa ít nhất 45–60 phút trước Shinkansen để phòng bus trễ."],
-        ["13:30–16:15","Shinkansen Mishima → Kyoto","Mang vali theo cùng chuyến tàu. Ưu tiên Hikari có dừng Mishima; nếu không phù hợp dùng Kodama/đổi tàu. Nozomi không dừng Mishima.","move","shinkansen"],
-        ["16:15–17:30","Nhận phòng Miyako Hotel Kyoto Hachijo","Cùng vali ra cửa Hachijo của ga Kyoto, đi bộ khoảng 2 phút đến khách sạn."],
+        ["07:00–08:50","Ăn sáng, ngắm Fuji hoặc quay lại Oishi","Chỉ đi Oishi nếu chiều hôm trước bị mây che và còn kịp bus đang xem. Còn lại dành sáng nghỉ."],
+        ["08:50–10:05","Trả phòng và đến ga Kawaguchiko","Lấy toàn bộ vali tại khách sạn, mang theo lên bus đi Mishima và có mặt trước giờ xe. Chuyến 11:20 thì không cần ra ga sớm đến thế.","move"],
+        ["10:20–12:50","Bus Fujikyu Kawaguchiko → Mishima · chưa đặt","Chưa giữ chỗ. Đang xem 10:20 → 11:50 hoặc 11:20 → 12:50, ¥5.000 cho 2 người, xuống Mishima Station North Exit.","move"],
+        ["11:50–13:40","Gửi vali và ăn trưa gần ga Mishima","Làm việc này sau khi bus tới. Gửi vali vào tủ khóa ở ga trước. Tới lúc 11:50 thì còn khoảng 2 giờ; tới lúc 12:50 thì bữa ngắn, vẫn phải ra cổng Shinkansen trước 13:55."],
+        ["13:55–16:34","Kodama 827 Mishima → Kyoto · đã đặt","Tàu N700, ghế thường đặt trước trên SmartEX: toa 14, ghế 8-D và 8-E phía núi Phú Sĩ. Harry và Giang. Mã #2006, đã trả ¥22.620 (Visa ••8372). Vali 160 cm vừa giá để hành lý, không cần ghế oversized.","move","shinkansen"],
+        ["16:34–17:30","Nhận phòng Miyako Hotel Kyoto Hachijo","Cùng vali ra cửa Hachijo của ga Kyoto, đi bộ khoảng 2 phút đến khách sạn."],
         ["18:00–20:30","Ăn tối gần ga Kyoto","Honke Daiichi Asahi Honten là một lựa chọn nếu còn mở và hàng chờ vừa phải."]
-       ],notes:[["warn","Đặt bus Mishima trước; chưa khóa chuyến Shinkansen cho tới khi kiểm tra lịch 27/12. <a href=\"https://bus.fujikyu.co.jp/highway/mishima/\" target=\"_blank\" rel=\"noopener\">Fujikyu Liner</a> · <a href=\"https://travel.jr-central.co.jp/plan/tokushu/shinkansen/station/\" target=\"_blank\" rel=\"noopener\">ga dừng Shinkansen</a>."]]},
+       ],notes:[
+        ["tip","SmartEX Reservation #2006 (Membership ID 8352185671), đã thanh toán ¥22.620 bằng Visa ••8372. Vali 28 inch Samsonite Essens Spinner 75/28 kích thước 75 × 52 × 33 cm = 160 cm, đúng quy định hành lý tiêu chuẩn của JR (≤160 cm): không cần ghế oversized, vừa giá để hành lý."],
+        ["tip","Trước Kodama 13:55, gửi vali vào tủ khóa ở ga Mishima rồi hãy đi ăn. <b>Unagi no Bando (うなぎの坂東)</b> — cửa Nam, đi bộ khoảng 2 phút, Tabelog 3.58, lươn nướng đặc sản Mishima (~¥4.000–4.999/người, vào cửa không cần đặt). <b>Numazu Uogashizushi</b> cửa Bắc — trong ASTY, cạnh điểm xuống bus và cổng Shinkansen, sushi vịnh Suruga (~¥2.000–3.500/người, mở cửa 11:00). <b>Sushi Unagi Dokoro Kyomaru (京丸)</b> — cách ga khoảng 104 m, Tabelog 3.48, có cả lươn và sushi (~¥2.000–3.999/người)."],
+        ["warn","Bus Fujikyu Kawaguchiko → Mishima ngày 27/12 chưa đặt. Đang xem 10:20 → 11:50 hoặc 11:20 → 12:50, ¥5.000 cho 2 người. Chuyến 11:20 tới lúc 12:50, sát giờ Kodama 827 lúc 13:55. <a href=\"https://bus.fujikyu.co.jp/highway/mishima/\" target=\"_blank\" rel=\"noopener\">Fujikyu Liner</a>."]
+       ]},
 
       {id:"d28",dnum:"28",dateLabel:"28",w:"Thứ 2",k:"京都",title:"Kimono và Kyoto phía Đông",sleep:"Miyako Hotel Kyoto Hachijo",
        maps:[{pts:[S("Miyako Hotel","Miyako Hotel Kyoto Hachijo",null,true),S("Okamoto Gion","Okamoto Kimono Rental Gion","road"),S("Gion Shirakawa · cầu Tatsumi","Tatsumi Bridge Gion Kyoto","walk"),S("Yasaka Shrine","Yasaka Shrine Kyoto","walk"),S("Maruyama Park","Maruyama Park Kyoto","walk"),S("Ninenzaka · Sannenzaka","Ninenzaka Sannenzaka Kyoto","walk"),S("Kiyomizu-dera","Kiyomizu-dera","walk")]}],
